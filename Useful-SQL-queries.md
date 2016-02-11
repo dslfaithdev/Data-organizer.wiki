@@ -54,3 +54,6 @@ select YEAR(created_time) as year, count(*) from sincere.post group by year;
 | 2015 |     1543 |
 +------+----------+
 ```
+
+Another one --
+select fb_id, count(*) as count from sincere.comment group by fb_id order by count desc limit 8192 into outfile '/tmp/sfw_comment.txt
