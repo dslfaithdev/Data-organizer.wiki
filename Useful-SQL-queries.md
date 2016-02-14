@@ -59,7 +59,7 @@ select YEAR(created_time) as year, count(*) from sincere.post group by year;
 `select fb_id, count(*) as count from sincere.comment group by fb_id order by count desc limit 8192 into outfile '/tmp/sfw_comment.txt`
 
 
-## 
+## Comment count / FB_user
 ```
 select fb_id, fb_name, count(*) as count from comments group by fb_id order by count desc  limit 30;                                                                                                                       
 ERROR 2006 (HY000): MySQL server has gone away
