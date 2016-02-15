@@ -1,6 +1,6 @@
 
 
-```
+```SQL
 select YEAR(created_time) as year, count(*) from sincere.post group by year;
 +------+----------+
 | year | count(*) |
@@ -56,16 +56,16 @@ select YEAR(created_time) as year, count(*) from sincere.post group by year;
 ```
 
 ## Another one --
-`select fb_id, count(*) as count from sincere.comment group by fb_id order by count desc limit 8192 into outfile '/tmp/sfw_comment.txt`
+```SQL
+select fb_id, count(*) as count from sincere.comment \
+  group by fb_id order by count desc limit 8192 \
+  into outfile '/tmp/sfw_comment.txt
+```
 
 
 ## Comment count / FB_user
-```
+```SQL
 select fb_id, fb_name, count(*) as count from comments group by fb_id order by count desc  limit 30;                                                                                                                       
-ERROR 2006 (HY000): MySQL server has gone away
-No connection. Trying to reconnect...
-Connection id:    28027513
-Current database: sincere
 
 +-----------------+----------------------------------+--------+
 | fb_id           | fb_name                          | count  |
