@@ -103,3 +103,5 @@ select fb_id, fb_name, count(*) as count from comments group by fb_id order by c
 +-----------------+----------------------------------+--------+
 30 rows in set (9 hours 51 min 53.53 sec)
 ```
+
+select YEAR(date) as year, count(*) from crawling.post group by year;
