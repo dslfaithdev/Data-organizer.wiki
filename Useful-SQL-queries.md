@@ -62,6 +62,8 @@ select fb_id, count(*) as count from sincere.comment \
   into outfile '/tmp/sfw_comment.txt
 ```
 
+select YEAR(created_time) as year, count(*) from sincere.comment where page_id = '25987609066' group by year;
+
 
 ## Comment count / FB_user
 ```SQL
